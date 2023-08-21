@@ -17,11 +17,11 @@ Pessoas que acompanham sua saúde diariamente, e hospitais, pois poderiam acessa
 
 
 ## 5. Identifique os principais critérios de qualidade para o produto;
-Segurança boa
-Interface amigável
-Fácil de manejar
-Confiabilidade
-Eficiência
+Segurança boa;
+Interface amigável;
+Fácil de manejar;
+Confiabilidade;
+Eficiência;
 
 ## 6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento).
 -segurança
